@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Assessment 2</title>
+        <style>
+            .large-btn {
+                font-size: 12px;
+                padding: 15 px 15 px;
+                width: 150px;
+                height: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Course Sign Up Page</h1>
+        <p>Please note:First Name, Last Name, Password, and Email are required</p>
+        <b><p>First Name</p></b>
+        <input type="text" name="first-name" required>
+        <b><p>Last Name</p></b> 
+        <input type="text" name="last-name" required>
+        <b><p>Email</p></b>
+        <input type="email" name="email" required>
+        <b><p>Password</p></b>
+        <input type="password" name="password" required>
+        <form method="get">
+            <p>Are you over the age of 18?</p>
+            <label for ="inside">Yes</label>
+            <input type="radio" id="inside" name="age" value="yes" required>
+            <label for ="outside">No</label>
+            <input type="radio" id="outside" name="age" value="no" required>
+            <p>Do you have Credit Card or Paypal?</p>
+            <select name="payment-method" required>
+                <option value="credit-card">Credit Card</option>
+                <option value="paypal">Paypal</option>
+            </select>
+            <br><br>
+            <button type ="submit" class="large-btn">Submit</button>
+        </form>
+    </body>
+</html>
